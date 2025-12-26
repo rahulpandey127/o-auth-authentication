@@ -32,7 +32,6 @@ function authCheck(req, res, next) {
   next();
 }
 
-//
 app.get("/dashboard", authCheck, (req, res) => {
   //   if (!req.isAuthenticated()) return res.redirect("/");
   console.log(req.user.photos[0]);
